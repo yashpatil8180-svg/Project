@@ -1,4 +1,4 @@
-students = ["Yash", "Rahul", "Amit"]
+students = ["Yash", "Rahul", "Amit", "Priya"]
 
 print("Student Management System")
 print("-------------------------")
